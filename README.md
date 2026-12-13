@@ -60,5 +60,3 @@ More analysis code (MIS-C autoimmune signatures, IVIG-induced autophagy in MIS-C
 ## 📫 Contact
 
 Department of Biological Sciences & Engineering, IIT Palakkad, Kerala, India · [Google Scholar](https://scholar.google.com/citations?user=7iKDBHYAAAAJ&hl=en)
-
----
